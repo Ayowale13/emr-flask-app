@@ -1,0 +1,246 @@
+/* =====================================================================
+   EMR AI Predictive Analytics System
+   Custom Stylesheet - Modern Medical Theme (Blue / White)
+   ===================================================================== */
+
+:root {
+    --primary-blue: #0d6efd;
+    --deep-blue: #094594;
+    --light-blue: #e9f2ff;
+    --accent-teal: #14b8a6;
+    --success-green: #198754;
+    --danger-red: #dc3545;
+    --text-dark: #1f2937;
+    --text-muted: #6b7280;
+    --surface-white: #ffffff;
+    --page-bg: #f4f8fc;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html, body {
+    height: 100%;
+}
+
+body {
+    background-color: var(--page-bg);
+    color: var(--text-dark);
+    font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+main {
+    flex: 1;
+}
+
+/* ---------------------------------------------------------------------
+   Header
+   --------------------------------------------------------------------- */
+.app-header {
+    background: linear-gradient(135deg, var(--deep-blue) 0%, var(--primary-blue) 100%);
+    color: var(--surface-white);
+    padding: 1.25rem 0;
+    box-shadow: 0 2px 8px rgba(9, 69, 148, 0.25);
+}
+
+.brand-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 48px;
+    height: 48px;
+    border-radius: 12px;
+    background-color: rgba(255, 255, 255, 0.15);
+    flex-shrink: 0;
+}
+
+.app-title {
+    font-size: 1.5rem;
+    font-weight: 700;
+    margin: 0;
+    letter-spacing: 0.02em;
+}
+
+.app-subtitle {
+    font-size: 0.9rem;
+    color: rgba(255, 255, 255, 0.85);
+}
+
+/* ---------------------------------------------------------------------
+   Cards
+   --------------------------------------------------------------------- */
+.form-card,
+.info-card {
+    border: none;
+    border-radius: 14px;
+    background-color: var(--surface-white);
+}
+
+.section-title {
+    color: var(--deep-blue);
+    font-weight: 700;
+}
+
+.info-title {
+    color: var(--deep-blue);
+    font-weight: 700;
+    font-size: 1.1rem;
+    margin-bottom: 0.75rem;
+}
+
+/* ---------------------------------------------------------------------
+   Form Elements
+   --------------------------------------------------------------------- */
+.form-label {
+    font-weight: 600;
+    color: var(--text-dark);
+}
+
+.form-control {
+    border: 1px solid #d6e2f1;
+    border-radius: 8px;
+    padding: 0.6rem 0.8rem;
+}
+
+.form-control:focus {
+    border-color: var(--primary-blue);
+    box-shadow: 0 0 0 0.2rem rgba(13, 110, 253, 0.15);
+}
+
+.form-text {
+    color: var(--text-muted);
+    font-size: 0.8rem;
+}
+
+.btn-primary {
+    background-color: var(--primary-blue);
+    border-color: var(--primary-blue);
+    font-weight: 600;
+    border-radius: 8px;
+    padding: 0.7rem 1.5rem;
+}
+
+.btn-primary:hover,
+.btn-primary:focus {
+    background-color: var(--deep-blue);
+    border-color: var(--deep-blue);
+}
+
+.btn-outline-primary {
+    color: var(--primary-blue);
+    border-color: var(--primary-blue);
+    font-weight: 600;
+    border-radius: 8px;
+    padding: 0.7rem 1.5rem;
+}
+
+.btn-outline-primary:hover,
+.btn-outline-primary:focus {
+    background-color: var(--primary-blue);
+    border-color: var(--primary-blue);
+    color: var(--surface-white);
+}
+
+/* ---------------------------------------------------------------------
+   Result Page Elements
+   --------------------------------------------------------------------- */
+.result-icon {
+    font-size: 3rem;
+    line-height: 1;
+}
+
+.result-icon.high-risk {
+    color: var(--danger-red);
+}
+
+.result-icon.low-risk {
+    color: var(--success-green);
+}
+
+.result-icon.error-icon {
+    color: #f0ad4e;
+}
+
+.badge-risk {
+    display: inline-block;
+    padding: 0.35em 0.85em;
+    border-radius: 999px;
+    font-size: 0.95rem;
+    font-weight: 700;
+    vertical-align: middle;
+}
+
+.badge-high {
+    background-color: rgba(220, 53, 69, 0.12);
+    color: var(--danger-red);
+}
+
+.badge-low {
+    background-color: rgba(25, 135, 84, 0.12);
+    color: var(--success-green);
+}
+
+.summary-table td {
+    padding: 0.35rem 0;
+    color: var(--text-dark);
+}
+
+.summary-table td:first-child {
+    color: var(--text-muted);
+    font-weight: 600;
+}
+
+.diagnosis-list {
+    padding-left: 1.25rem;
+    margin-bottom: 0;
+}
+
+.diagnosis-list li {
+    margin-bottom: 0.6rem;
+    line-height: 1.5;
+}
+
+.diagnosis-list li:last-child {
+    margin-bottom: 0;
+}
+
+/* ---------------------------------------------------------------------
+   Footer
+   --------------------------------------------------------------------- */
+.app-footer {
+    background-color: var(--surface-white);
+    border-top: 1px solid #e5edf7;
+    padding: 1.25rem 0;
+    color: var(--text-muted);
+}
+
+/* ---------------------------------------------------------------------
+   Alerts
+   --------------------------------------------------------------------- */
+.alert-danger {
+    border-radius: 10px;
+    border: none;
+    background-color: rgba(220, 53, 69, 0.08);
+    color: var(--danger-red);
+}
+
+/* ---------------------------------------------------------------------
+   Responsive Tweaks
+   --------------------------------------------------------------------- */
+@media (max-width: 576px) {
+    .app-title {
+        font-size: 1.2rem;
+    }
+
+    .app-subtitle {
+        font-size: 0.8rem;
+    }
+
+    .result-icon {
+        font-size: 2.25rem;
+    }
+}
